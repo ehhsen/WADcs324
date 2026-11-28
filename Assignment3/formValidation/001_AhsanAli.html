@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Construction Quotation Request | Khizar Real Estate</title>
+
+    <link rel="stylesheet" href="../../formValidation/001_AhsanAli.css">
+</head>
+<body>
+
+    <main class="form-container">
+
+        <header class="form-header">
+            <h1>Construction Quotation Request</h1>
+            <p>
+                Tell us about your project and our team will get in touch
+                with you.
+            </p>
+        </header>
+
+        <form id="quotationForm" novalidate>
+
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName"
+                       placeholder="Enter your full name">
+                <span class="error-message" id="nameError"></span>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="03001234567">
+                <span class="error-message" id="phoneError"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com">
+                <span class="error-message" id="emailError"></span>
+            </div>
+
+            <!-- Plot Size -->
+            <div class="form-group">
+                <label for="plotSize">Plot Size (in Marla)</label>
+                <input type="number" id="plotSize" name="plotSize"
+                       placeholder="e.g. 5" min="1" max="100">
+                <span class="error-message" id="plotSizeError"></span>
+            </div>
+
+            <!-- Service Selection -->
+            <div class="form-group">
+                <label for="service">Service Required</label>
+                <select id="service" name="service">
+                    <option value="">Select a service</option>
+                    <option value="construction">Construction Packages</option>
+                    <option value="architecture">Architectural Design & Map Approvals</option>
+                    <option value="interior">Interior Designing</option>
+                    <option value="sales">Sales & Purchase</option>
+                    <option value="consultancy">Consultancy</option>
+                </select>
+                <span class="error-message" id="serviceError"></span>
+            </div>
+
+            <!-- Preferred Contact Method -->
+            <fieldset class="form-group">
+                <legend>Preferred Contact Method</legend>
+
+                <label>
+                    <input type="radio" name="contactMethod" value="phone">
+                    Phone Call
+                </label>
+
+                <label>
+                    <input type="radio" name="contactMethod" value="email">
+                    Email
+                </label>
+
+                <span class="error-message" id="contactMethodError"></span>
+            </fieldset>
+
+            <!-- Additional Details -->
+            <div class="form-group">
+                <label for="details">Additional Project Details</label>
+                <textarea id="details" name="details" rows="4"
+                          placeholder="Describe your project (optional)"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit Request
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+
+    </main>
+
+    <script src="../../formValidation/001_AhsanAli.js"></script>
+</body>
+</html>

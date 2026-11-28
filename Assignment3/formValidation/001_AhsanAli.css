@@ -1,0 +1,170 @@
+
+/* Khizar Real Estate - Form Validation Page */
+
+/* Website color scheme */
+:root {
+    --red: #b30000;
+    --black: #000000;
+    --grey: #d9d9d9;
+    --light: #f2f2f2;
+    --white: #ffffff;
+}
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--black);
+    background: var(--grey);
+}
+
+/* Main form container */
+.form-container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background: var(--white);
+    border-top: 6px solid var(--red);
+    border-radius: 5px;
+}
+
+/* Form heading */
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--grey);
+}
+
+.form-header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.form-header p {
+    margin: 0;
+    color: #555555;
+}
+
+/* Form fields */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group > label,
+.form-group legend {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input:not([type="radio"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    background: var(--light);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Focus effect */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border: 2px solid var(--red);
+    background: var(--white);
+}
+
+/* Radio buttons */
+fieldset.form-group {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+fieldset input[type="radio"] {
+    accent-color: var(--red);
+}
+
+/* Submit button */
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: var(--red);
+    color: var(--white);
+    border: 2px solid var(--red);
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: var(--black);
+    border-color: var(--black);
+}
+
+/* Error and success states (for JavaScript) */
+.error-message {
+    display: block;
+    color: var(--red);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.invalid {
+    border: 2px solid var(--red) !important;
+    background: #fff0f0 !important;
+}
+
+.valid {
+    border: 2px solid #27833b !important;
+}
+
+/* Form feedback message */
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .form-container {
+        margin: 10px auto;
+        padding: 20px;
+    }
+
+    .form-header h1 {
+        font-size: 23px;
+    }
+}
