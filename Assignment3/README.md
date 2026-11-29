@@ -48,7 +48,14 @@ Assignment3/
 
 ### Muhammad Khizar – Group Member
 
-- **Part 1:** Responsible for implementing Part 1 of Assignment 3.
+- **Part 1:**
+- Implemented Dynamic Rendering of content using DOM Manipulation methods and Array of objects.
+- Developed Reusable dynamic navbar supporting Hamburg menu style for mobile responsiveness
+- Used Lazy Loading concept in project section
+- **Part 3:**
+- Implemented individual Form Validation .
+- **Part 4:**
+- Contributed with the team Lead and updation of README.
 
 # Bonus Tasks
 
