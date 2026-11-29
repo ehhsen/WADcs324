@@ -7,23 +7,11 @@
   <title>Projects | Khizar Real Estate &amp; Builders</title>
   <link rel="stylesheet" href="../../index.css">
 </head>
-<body>
+
+<body data-root="../../">
   <a class="skip" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="Khizar Real Estate &amp; Builders logo"></a>
-      <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="projects.html" class="current" aria-current="page">Projects</a></li>
-        <li><a href="process.html">Process</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      </nav>
-    </div>
-  </header>
+
+  <div id="header-placeholder"></div>
 
   <main id="main">
     <section class="page-title">
@@ -38,14 +26,16 @@
         <label for="sector">Filter by sector</label>
         <select id="sector">
           <option value="all">All sectors</option>
+          <option value="M">Sector M</option>
           <option value="A">Sector A</option>
-          <option value="B">Sector B</option>
-          <option value="C">Sector C</option>
+          <option value="H">Sector H</option>
+          <option value="N">Sector N</option>
         </select>
+        
         <div class="status-buttons">
-          <button type="button" class="active">All</button>
-          <button type="button">Ongoing</button>
-          <button type="button">Completed</button>
+          <button type="button" class="active" id = "all">All</button>
+          <button type="button" id = "ongoing">Ongoing</button>
+          <button type="button" id = "completed">Completed</button>
         </div>
         <div class="map">
           <strong>Map: Bahria Enclave</strong>
@@ -53,42 +43,7 @@
         </div>
       </aside>
       <section aria-label="Projects">
-        <article class="project" data-sector="A">
-          <header><h3>Executive Villa 1</h3><p><span class="badge done">Completed</span> Sector A, Bahria Enclave</p></header>
-          <div class="body">
-            <div class="thumbs"><span>Photo 1</span><span>Photo 2</span><span>Photo 3</span></div>
-            <p>10 Marla double-storey house with modern elevation.</p>
-            <p><strong>Specifications:</strong> Marble flooring, wooden doors, imported fittings.</p>
-            <blockquote>&ldquo;Delivered on time and the quality is excellent.&rdquo;</blockquote>
-          </div>
-        </article>
-        <article class="project" data-sector="B">
-          <header><h3>Family Home 2</h3><p><span class="badge">Ongoing</span> Sector B, Bahria Enclave</p></header>
-          <div class="body">
-            <div class="thumbs"><span>Photo 1</span><span>Photo 2</span><span>Photo 3</span></div>
-            <p>5 Marla house with three bedrooms and a lounge.</p>
-            <p><strong>Specifications:</strong> Grey structure complete, finishing in progress.</p>
-            <blockquote>&ldquo;Regular updates made the process stress free.&rdquo;</blockquote>
-          </div>
-        </article>
-        <article class="project" data-sector="C">
-          <header><h3>Corner House 3</h3><p><span class="badge done">Completed</span> Sector C, Bahria Enclave</p></header>
-          <div class="body">
-            <div class="thumbs"><span>Photo 1</span><span>Photo 2</span><span>Photo 3</span></div>
-            <p>1 Kanal corner house with garden and car porch.</p>
-            <p><strong>Specifications:</strong> Italian tiles, double-glazed windows, solar-ready roof.</p>
-            <blockquote>&ldquo;Very professional team, highly recommended.&rdquo;</blockquote>
-          </div>
-        </article>
-        <article class="project" data-sector="A">
-          <header><h3>Modern Duplex 4</h3><p><span class="badge">Ongoing</span> Sector A, Bahria Enclave</p></header>
-          <div class="body">
-            <div class="thumbs"><span>Photo 1</span><span>Photo 2</span><span>Photo 3</span></div>
-            <p>7 Marla duplex with open kitchen design.</p>
-            <p><strong>Specifications:</strong> Foundation and first slab completed.</p>
-            <blockquote>&ldquo;Clear pricing and honest advice from the start.&rdquo;</blockquote>
-          </div>
-        </article>
+        
       </section>
       <aside aria-label="Lists">
         <div class="panel">
@@ -107,16 +62,11 @@
     </div>
   </main>
 
-  <footer>
-    <div class="footer-inner">
-      <address>
-        <strong>Location:</strong> Bahria Enclave, Islamabad<br>
-        <strong>Phone:</strong> <a href="tel:+920000000000">+92 000 0000000</a><br>
-        <strong>Email:</strong> <a href="mailto:info@khizarbuilders.pk">info@khizarbuilders.pk</a>
-      </address>
-      <img src="../../assets/images/logo.jpg" alt="Khizar Real Estate &amp; Builders">
-      <p class="fbr">FBR Registered</p>
-    </div>
-  </footer>
+  <div id="footer-placeholder"></div>
+
+
+  <script src="../js/projects.js"></script>
+  <script src="../../index.js"></script>
+
 </body>
 </html>
