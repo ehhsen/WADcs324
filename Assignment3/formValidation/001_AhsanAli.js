@@ -123,7 +123,6 @@ document.addEventListener("DOMContentLoaded", function () {
     function validatePlotSize() {
 
         const plotValue = plotSize.value.trim();
-        const size = Number(plotValue);
 
         if (plotValue === "") {
 
@@ -131,7 +130,9 @@ document.addEventListener("DOMContentLoaded", function () {
             return false;
         }
 
-        if (!Number.isFinite(size) || size < 1 || size > 100) {
+        const size = Number(plotValue);
+
+        if (isNaN(size) || !isFinite(size) || size < 1 || size > 100) {
 
             showError(plotSize, plotSizeError,
                 "Plot size must be between 1 and 100 Marla.");
@@ -165,13 +166,16 @@ document.addEventListener("DOMContentLoaded", function () {
             'input[name="contactMethod"]'
         );
 
-        const selectedContact = Array.from(contactOptions).find(
-            function (option) {
-                return option.checked;
-            }
-        );
+        let selected = false;
 
-        if (!selectedContact) {
+        for (let option of contactOptions) {
+
+            if (option.checked) {
+                selected = true;
+            }
+        }
+
+        if (!selected) {
 
             contactMethodError.textContent =
                 "Please select a contact method.";
@@ -234,11 +238,14 @@ document.addEventListener("DOMContentLoaded", function () {
         ];
 
         // Check whether all validations passed
-        const isFormValid = validationResults.every(
-            function (result) {
-                return result === true;
+        let isFormValid = true;
+
+        for (let result of validationResults) {
+
+            if (result === false) {
+                isFormValid = false;
             }
-        );
+        }
 
         if (isFormValid) {
 
@@ -264,4 +271,5 @@ document.addEventListener("DOMContentLoaded", function () {
 
         }
     });
+
 });
